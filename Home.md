@@ -2,7 +2,7 @@
 ## Live Link: https://press-play-app.herokuapp.com/
 
 * [Backend API Documentation](https://github.com/gisales92/SoundCloudClone/wiki/Backend-API-Documentation)
-* [Database Schema]
+* [Database Schema](https://github.com/gisales92/SoundCloudClone/wiki/Database-Schema-Design)
 * [Front End Routes]
 * [MVP's]
 * [State Shape]
