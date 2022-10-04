@@ -2,8 +2,6 @@
 
 For a live demo of this api go to: https://press-play-app.herokuapp.com/api
 
-## API Documentation
-
 ## All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
