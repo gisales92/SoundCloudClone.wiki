@@ -1,9 +1,5 @@
 # `Press Play App`
 
-## Database Schema Design
-
-![dbSchema](https://user-images.githubusercontent.com/89956996/193712556-c8903cb2-26de-4d16-830a-e3e988f9302c.png)
-
 For a live demo of this api go to: https://press-play-app.herokuapp.com/api
 
 ## API Documentation
