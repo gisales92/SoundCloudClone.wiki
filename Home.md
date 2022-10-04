@@ -1,7 +1,7 @@
 # Welcome to the Press Play wiki!
 ## Live Link: https://press-play-app.herokuapp.com/
 
-* [Backend API Documentation]
+* [Backend API Documentation](https://github.com/gisales92/SoundCloudClone/wiki/Backend-API-Documentation)
 * [Database Schema]
 * [Front End Routes]
 * [MVP's]
